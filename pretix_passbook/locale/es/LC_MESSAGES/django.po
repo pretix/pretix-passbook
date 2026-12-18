@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-08-16 15:52+0200\n"
-"PO-Revision-Date: 2026-12-18 13:49+0000\n"
+"PO-Revision-Date: 2026-12-19 00:11+0000\n"
 "Last-Translator: Tim <plicnetwork@gmail.com>\n"
 "Language-Team: Spanish <https://translate.pretix.eu/projects/pretix/pretix-"
 "plugin-passbook/es/>\n"
@@ -89,7 +89,7 @@ msgstr "Icono de evento para pantallas Retina {}x"
 
 #: pretix_passbook/passbook.py:75
 msgid "Event logo"
-msgstr "Logo del evento"
+msgstr "Logotipo del evento"
 
 #: pretix_passbook/passbook.py:84 pretix_passbook/passbook.py:95
 msgid "Event logo for Retina {}x displays"
